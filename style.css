@@ -1,0 +1,66 @@
+body{
+font-family: Arial, sans-serif;
+background:#f4f6f8;
+text-align:center;
+margin:0;
+}
+
+h1{
+margin:20px;
+}
+
+.form-container{
+margin:20px;
+}
+
+input{
+padding:8px;
+margin:5px;
+width:150px;
+}
+
+button{
+padding:8px 12px;
+background:#2c3e50;
+color:white;
+border:none;
+cursor:pointer;
+border-radius:4px;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+padding:20px;
+}
+
+.product{
+background:white;
+padding:15px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.product img{
+width:120px;
+height:120px;
+object-fit:contain;
+margin-bottom:10px;
+}
+
+.product h3{
+font-size:16px;
+height:40px;
+overflow:hidden;
+}
+
+.product p{
+font-weight:bold;
+margin:10px 0;
+}
+
+.product button{
+margin:5px;
+}
